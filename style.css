@@ -1,0 +1,136 @@
+/* General */
+body {
+  font-family: 'Roboto', sans-serif;
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+}
+.nav-link{
+  width: 100px;
+}
+.nav-link:hover{
+  color: white;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: url('https://via.placeholder.com/1600x900') center/cover no-repeat;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero span {
+  color: #0d6efd;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  color:black
+}
+.section-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  width: 60px;
+  height: 4px;
+  background: #0d6efd;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+.rounded-circle {
+    height: 420px;
+    width: 270px;
+    border-radius: 0%;
+}
+#skills{
+    height: 55vh;
+}
+
+/* Skills Section */
+.skill-card h5 {
+  margin-bottom: 0.5rem;
+}
+#Let{
+  padding-top: 50px;
+  align-items: center;
+}
+
+.progress {
+  height: 10px;
+  background-color: #e9ecef;
+  border-radius: 5px;
+}
+
+.progress-bar {
+  background-color: #0d6efd;
+}
+/* Experience & Education Cards */
+.job-card, .edu-card {
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+.job-card:hover, .edu-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+.job-card h3, .edu-card h3 {
+  color: #0d6efd;
+  margin-bottom: 0.3rem;
+}
+
+.job-card span, .edu-card span {
+  font-size: 0.9rem;
+  color: #555;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+#edu{
+  margin-top: 10px;
+  padding-top: 30px;
+}
+/* Portfolio Section */
+.portfolio-item img {
+  transition: transform 0.3s ease;
+}
+
+.portfolio-item img:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .skill-card {
+    margin-bottom: 1rem;
+  }
+}
